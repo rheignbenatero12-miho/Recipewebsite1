@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background: url(bggif.gif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+    .login-form{
+    width: 400px;
+    background: transparent;
+    border-radius: 35px;
+    border-style: outset;
+    backdrop-filter: blur(5px);
+    padding: 25px ;
+    color: white;
+
+    }
+
+    .login-form h1{
+    font-size: 35px;
+    text-align: center;
+    }
+
+    .login-form .input-box{
+    width: 100px;
+    height: 50px;
+    margin: 30px;
+    }
+
+    .input-box input{
+        width:  332px;
+        height: 35px;
+        background: transparent;
+        border: none;
+        outline: none;
+        border: 2px solid rgba(225, 225, 225, .2);
+        border-radius: 45px;
+        color: black;
+        padding: 5px;
+    }
+
+    .input-box input::placeholder{
+    color: white;
+    }
+
+    .remember-me{
+    display: flex;
+    font-size: 14px;
+    margin: 30px;
+    }
+
+    .btn{
+    width: 400px;
+    height: 50px;
+    background-color: whitesmoke;
+    border: none;
+    border-radius: 45px;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    }
+    
+
+    .register-link{
+        font-size: 14px;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .register-link a{
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .register-link a:hover{
+        text-decoration: underline;
+
+    }
+
+    .btn a{
+        text-decoration: none;
+    }
+
+</style>
+
+
+
+<body>
+    <div class="login-form">
+        <form action="./recipe.html">
+        <h1>Login</h1>
+        <div class="input-box">
+        <input type="text" placeholder="Email" required>
+    </div>
+
+    <div class="input-box">
+        <input type="Password" placeholder="Password" required>
+    </div>
+
+    <div class="remember-me">
+        <label><input type="checkbox">Remember Me</label>
+    </div>
+
+
+    <button   type="Submit" class="btn">Login</button>
+    
+        <div class="register-link"></div>
+        <p>Don't have an account? <a href="registration1.html">Register</a></p>
+    </div>
+    </form>
+    </div>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html> <!-- Sinasabi niya sa browser na HTML5 document to
+ Para alam ng browser kung anong version ng HTML ang gagamitin -->
+<html lang="en"> <!--lauguage-->
+
+<head>
+    <meta charset="UTF-8"> <!--Para ma-support ang special characters gaya ng emojis or symbols-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Ginagawa nitong responsive yung page
+Important ito para maayos sa phone, tablet, laptop yung mata name viewport, tsaka yung haba ayon -->
+
+    <title>Kitchen Master Portal</title>
+    <!-- Bootstrap 5 CSS Lang -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+  
+  
+<style>
+  
+  body
+{
+  background-image:Url(https://i.pinimg.com/originals/27/14/29/271429a1b1cb41ff1403ed57bd9b1a7d.gif); 
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+  .custom-footer {
+    background: linear-gradient(90deg, #ff4da6, #ff99cc);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bolder;
+  }
+
+
+main{
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+
+  header h1 {
+    color:#bf1469;
+    font-weight: bolder;
+    
+}
+
+header p {
+    color: #af4975; 
+    font-weight: bold;
+}
+
+.btn-custom {
+    background-color: #ff4da6;
+    color: white;
+}
+
+.btn-custom:hover {
+    background-color: #e60073;
+}
+  #theme-color{
+      width: 50px; height: 50px;
+  }
+
+.section1
+  {
+    border-radius: 30px;
+    backdrop-filter: blur (100px);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(205, 12, 141, 0.841);
+    border-radius: 12px;
+    padding: 5px;
+    -webkit-backdrop-filter: blur(10px);
+  }
+  
+  .section2
+  {
+    border-style: groove;
+    backdrop-filter: blur (100px);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(205, 12, 141, 0.841);
+    border-radius: 12px;
+    padding: 5px;
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+#color{
+    width: 50px; 
+    height: 50px;
+}
+
+  </style> <!--yung hover pag tinutok mo yung mouse nag iiba kulay niya-->
+
+
+
+
+    <div class="container mt-5">
+    <!--container eto yung centered content with margin tas mt-5  margin-top space sa taas siya para hindi dikit sa gilid yung form-->
+    <div class="row justify-content-center"><!--para ma horizontal layout tsaka ma center yung content-->
+    <div class="col-md-10" class="rounded-10">
+    <!--column size pag medium screen pataas 10 out of 12 columns ang width hindi full width, mas malinis  kasi tignan-->
+
+
+    <header class="container py-4 mb-5"> <!--nalilito ako, para sa intro ata-->
+    <h1>Reign of Flavors</h1>
+    <p>Complete Database Registration & Profile Management</p>
+
+    </header>
+    <main class="container">
+
+
+
+                   
+    <div class="section1 mb-5">                 
+    <div class="card-body p-4">
+    <h4 class="text-center mb-4">Account Registration</h4>
+    <!--may shadow tas margin para maganda tignan-->
+
+    <form><!--container ng input fields-->
+
+
+    <div class="container mt-3">
+
+    <form>
+    <div class="row">
+    <div class="col">
+    <input type="text" class="form-control" placeholder="First Name"
+    name="fname">
+
+    <br>
+
+    </div>
+    <div class="col">
+    <input type="Last Name" class="form-control" placeholder="Last Name"
+    name="lname">
+    </div>
+    </div>
+    </form>
+    </div>
+
+
+    <input type="text" class="form-control" placeholder="Enter email" name="email">
+
+    <br>
+
+    <input type="password" class="form-control" placeholder="Enter password"
+                                        name="pswd">
+
+    <br>
+    <div class="mb-3">
+    <label>Date of Birth</label>
+    <input type="date" class="form-control" required>
+    </div>
+
+
+    <label>Gender</label>
+
+    <div>
+    <input class="form-check-input" type="radio" name="gender" value="female"
+    required>
+    <label class="form-check-label">Female</label>
+    </div>
+    <div class="form-check form-check-inline">
+    <input class="form-check-input" type="radio" name="gender" value="Male"
+    required>
+    <label class="form-check-label">Male</label>
+    </div>
+
+    <br><br>
+
+    <label for="phone" class="form-label">Phone Number</label>
+    <input type="tel" class="form-control" id="phone" placeholder="099-099-0999"
+    name="Password">
+
+
+    <div class="form-check mb-3">
+    <input class="form-check-input" type="checkbox" id="remember">
+    <label class="form-check-label" for="remember"> <!--optional-->
+    Remember me
+    </label>
+    </div>
+
+
+
+    </form>
+    </div>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div class="section2"
+    <div class="card shadow">
+    <div class="card-body p-4">
+    <h4 class="text-center mb-4">Preferences & Statistics</h4> <!--additional info-->
+
+    <form>
+    <div class="mb-3">
+    <label class="form-label">Personal Food blog</label>
+    <input type="Personal Food blog" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+    <label class="form-label">Average Servings</label>
+    <input type="Average Servings" class="form-control" required>
+    </div>
+    </form>
+
+
+    <div class="form-group mb-3">
+    <label class="form-label d-block">Cooking Level</label>
+    <div class="d-flex gap-3">
+    <label class="form-check-label">
+    <input type="radio" name="level" value="beginner"> Beginner
+
+    </label>
+    <label class="form-check-label">
+    <input type="radio" name="level" value="intermediate"> Intermediate
+
+    </label>
+
+
+    <label class="form-check-label">
+    <input type="radio" name="level" value="pro"> Professional
+    </label>
+    </div>
+    <br>
+    <div class="mb-3">
+    <label>Biography</label>
+    <textarea class="form-control" rows="3"
+    placeholder="Tell us about your journey to your cooking skills"
+    required></textarea>
+    <br>
+
+    <div class="row mb-3">
+    <div class="form-group col-md-6">
+    <label for="session" class="form-label">Preferred Cooking Session</label>
+    <input type="datetime-local" id="session" name="session">                     
+    </div>
+
+    <div class="form-group col-md-6">
+    <label for="theme-color" class="form-label">Kitchen Theme Color</label>
+    <input type="color" id="color" name="theme-color" value="#A94064"
+    class="form-control form-control-color bg-transparent border-0 p-0">
+    </div>
+    </div>
+
+
+
+
+
+
+  
+   <div class="mb-3">
+    <label>Country</label>
+    <select class="form-select">
+    <option>China</option>
+    <option>Japan</option>
+    <option>Philippines</option>
+    <option>Russia</option>
+    </select>
+    </div>
+
+
+    </div>
+
+    <div class="form-group mb-3">
+    <label class="form-check-label">
+    <input type="checkbox" name="terms" required>
+    I agree to the Terms and Conditions
+    </label>
+
+    <br><br>
+
+    <a href="./index.html">
+      <button type="submit" class="btn btn-custom w-100 mb-3">Register</button>
+    </a>
+    
+    <form action="login1.html" method="post">
+</form>
+
+    <br><br>
+
+    <p class="text-center">Already have an account? <a href="index.html">Login</a></p>
+    </form>
+    </div>
+    </div>
+
+
+
+
+
+
+    <footer class="custom-footer">
+    &copy; 2026 Reign of Flavors Website
+    </footer>
+
+    </form>
+    </div>
+    </div>
+
+    </body>
+    </html>
